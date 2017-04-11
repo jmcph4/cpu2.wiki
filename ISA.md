@@ -9,8 +9,11 @@
     |--------------32 bits--------------|
 
 O - opcode
+
 D - destination
+
 S - source
+
 V - value
 
 ## Instruction Listing ##
