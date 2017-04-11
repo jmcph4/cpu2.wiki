@@ -2,11 +2,11 @@
 ---
 
 ## Instruction Format ##
-+--------+--------+--------+--------+
-|OOOOOOOO|DDDDDDDD|SSSSSSSS|VVVVVVVV|
-+--------+--------+--------+--------+
-|-8 bits-|-8 bits-|-8 bits-|-8 bits-|
-|--------------32 bits--------------|
+    +--------+--------+--------+--------+
+    |OOOOOOOO|DDDDDDDD|SSSSSSSS|VVVVVVVV|
+    +--------+--------+--------+--------+
+    |-8 bits-|-8 bits-|-8 bits-|-8 bits-|
+    |--------------32 bits--------------|
 
 O - opcode
 D - destination
